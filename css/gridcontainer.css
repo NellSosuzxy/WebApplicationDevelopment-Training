@@ -1,0 +1,75 @@
+/* --- GRID CONTAINER (The Main Layout) --- */
+.grid-container {
+    display: grid;
+    /* Create 3 columns */
+    grid-template-columns: repeat(3, auto);
+    gap: 30px;
+    /* Space between the cards */
+    max-width: 1200px;
+    margin: 0 auto;
+    /* Center the container on the page */
+}
+
+/* --- CARD STYLING --- */
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 50%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+.card h3 {
+    color: #333;
+    margin-top: 0;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* --- BUTTON STYLING --- */
+.button {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #0056b3;
+}
+
+/* --- RESPONSIVENESS (Media Query) --- */
+@media (max-width: 768px) {
+    .grid-container {
+        /* Change the layout to a single column */
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+pre { font-family: inherit; font-size: 1rem; white-space: pre-wrap; background: #f9f9f9; padding: 20px; border-radius: 10px; }
+
