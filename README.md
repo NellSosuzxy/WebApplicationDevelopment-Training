@@ -1,4 +1,4 @@
-# My First Website (WAD Lab Project) 🚀
+# My First Website (WAD Lab Project) 
 
 Welcome to the official repository of my first website! This project was developed during my lab sessions for the Web Application Development (WAD) subject.
 
